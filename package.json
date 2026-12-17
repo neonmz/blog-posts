@@ -1,0 +1,9 @@
+{
+	"name": "blog-posts",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"new-post": "node scripts/new-post.js",
+		"generate-taxonomy": "node scripts/generate-taxonomy.js"
+	}
+}
