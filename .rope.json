@@ -23,7 +23,7 @@
 	],
 	"rules": [
 		{
-			"from": ".",
+			"from": "posts",
 			"to": "src/content/posts",
 			"mode": "copy"
 		}
