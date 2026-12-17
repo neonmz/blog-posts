@@ -1,0 +1,31 @@
+{
+	"version": 1,
+	"id": "blog-posts",
+	"ignore": [
+		"README.md",
+		"README.*.md",
+		"LICENSE",
+		"LICENSE.*.md",
+		"CHANGELOG.md",
+		"CONTRIBUTING.md",
+		"CODE_OF_CONDUCT.md",
+		"SECURITY.md",
+		"node_modules/",
+		"dist/",
+		"build/",
+		"package.json",
+		"pnpm-lock.yaml",
+		"package-lock.json",
+		"yarn.lock",
+		".DS_Store",
+		"Thumbs.db",
+		"*.swp"
+	],
+	"rules": [
+		{
+			"from": ".",
+			"to": "src/content/posts",
+			"mode": "copy"
+		}
+	]
+}
