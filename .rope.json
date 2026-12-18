@@ -30,7 +30,8 @@
 		{
 			"from": "taxonomy",
 			"to": ".build-cache/taxonomy",
-			"mode": "merge"
+			"mode": "merge",
+			"isolate": true
 		}
 	]
 }
